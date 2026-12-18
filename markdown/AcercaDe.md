@@ -13,4 +13,4 @@
 Este manual describe la versión 3.0. Si algo no coincide con lo que ves en pantalla, comprueba la versión en **Ayuda › Acerca de GymFit Manager**.
 
 ***
-_Creado con el Personal Edition de HelpNDoc: [De Word a ePub o Kindle eBook: una guía completa](<https://www.helpndoc.com/es/guias-paso-a-paso/c%C3%B3mo-convertir-un-archivo-docx-de-word-en-un-ebook-epub-o-kindle/>)_
+_Creado con el Personal Edition de HelpNDoc: [No permita que usuarios no autorizados vean sus archivos PDF: aprenda a establecer contraseñas](<https://www.helpndoc.com/es/guias-paso-a-paso/c%C3%B3mo-generar-un-documento-pdf-encriptado-protegido-con-contrase%C3%B1a/>)_

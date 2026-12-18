@@ -11,4 +11,4 @@ Esta sección explica cada tarea que puedes hacer con la aplicación: 
 - [Menús y atajos de teclado](<AtajosTeclado.md>): todas las opciones de menú y sus atajos.
 
 ***
-_Creado con el Personal Edition de HelpNDoc: [Edite y exporte sin esfuerzo documentos Markdown](<https://www.helpndoc.com/es/descubrir-funciones/importar-exportar-markdown-usando-herramienta-creacion-documentacion-ayuda-helpndoc/>)_
+_Creado con el Personal Edition de HelpNDoc: [Convierte fácilmente tus archivos de ayuda WinHelp HLP a CHM con la guía paso a paso de HelpNDoc](<https://www.helpndoc.com/es/guias-paso-a-paso/c%C3%B3mo-convertir-un-archivo-de-ayuda-hlp-winhelp-en-un-archivo-de-ayuda-chm-html-help/>)_

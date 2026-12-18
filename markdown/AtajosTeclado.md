@@ -32,4 +32,4 @@
 También puedes abrir cualquier menú con la tecla Alt y la letra subrayada: Alt+A abre Archivo, Alt+S abre Socios.
 
 ***
-_Creado con el Personal Edition de HelpNDoc: [De Word a ePub o Kindle eBook: una guía completa](<https://www.helpndoc.com/es/guias-paso-a-paso/c%C3%B3mo-convertir-un-archivo-docx-de-word-en-un-ebook-epub-o-kindle/>)_
+_Creado con el Personal Edition de HelpNDoc: [Crea sin esfuerzo un sitio web de documentación de calidad profesional con HelpNDoc](<https://www.helpndoc.com/es/descubrir-funciones/producir-paginas-web-html/>)_

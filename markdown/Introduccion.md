@@ -24,4 +24,4 @@ Si es la primera vez que usas la aplicación, empieza por [Requisitos e instala
 A los recepcionistas de GymFit. No hace falta saber de informática: basta con saber usar el ratón y el teclado.
 
 ***
-_Creado con el Personal Edition de HelpNDoc: [Transforme su proceso de documentación con Project Analyzer de HelpNDoc](<https://www.helpndoc.com/es/descubrir-funciones/analizador-avanzado-proyectos/>)_
+_Creado con el Personal Edition de HelpNDoc: [Transforma tu documento de Word en un libro electrónico de calidad profesional con HelpNDoc](<https://www.helpndoc.com/es/guias-paso-a-paso/c%C3%B3mo-convertir-un-archivo-docx-de-word-en-un-ebook-epub-o-kindle/>)_

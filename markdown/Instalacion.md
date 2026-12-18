@@ -24,4 +24,4 @@ Para usar GymFit Manager 3.0 necesitas: 
 La ventana debe mostrar el formulario «Nuevo socio» y una tabla con cuatro socios de ejemplo. Si es así, continúa con [Primeros pasos](<PrimerosPasos.md>). Si la ventana no se abre, revisa las [Preguntas frecuentes](<FAQ.md>).
 
 ***
-_Creado con el Personal Edition de HelpNDoc: [Maximice sus capacidades de documentación con la interfaz de usuario fácil de usar de HelpNDoc](<https://www.helpndoc.com/es/descubrir-funciones/asombrosa-interfaz-de-usuario/>)_
+_Creado con el Personal Edition de HelpNDoc: [Edite y exporte sin esfuerzo documentos Markdown](<https://www.helpndoc.com/es/descubrir-funciones/importar-exportar-markdown-usando-herramienta-creacion-documentacion-ayuda-helpndoc/>)_

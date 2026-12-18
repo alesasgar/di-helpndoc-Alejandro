@@ -46,4 +46,4 @@ Haz clic derecho sobre un socio para ver sus acciones: 
 Si no has seleccionado ningún socio, la barra de estado te pedirá que elijas uno. Más información sobre los avisos en [Mensajes de error y avisos](<MensajesError.md>).
 
 ***
-_Creado con el Personal Edition de HelpNDoc: [Optimice la creación de archivos de ayuda de su CHM con HelpNDoc](<https://www.helpndoc.com/es/descubrir-funciones/crear-archivos-chm-de-ayuda/>)_
+_Creado con el Personal Edition de HelpNDoc: [Generador de documentación Qt Help de ayuda gratuito](<https://www.helpndoc.com/es/>)_

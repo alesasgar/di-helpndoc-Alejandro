@@ -33,4 +33,4 @@ En la versión 3.0 de GymFit Manager estas opciones todavía no están dispo
 Comprueba que tienes Java 21 o superior con java -version y vuelve a seguir los pasos de [Requisitos e instalación](<Instalacion.md>).
 
 ***
-_Creado con el Personal Edition de HelpNDoc: [Productor gratuito de EPub](<https://www.helpndoc.com/es/crear-ebooks-epub/>)_
+_Creado con el Personal Edition de HelpNDoc: [Convierta sin esfuerzo su documento de Word en un libro electrónico: una guía paso a paso](<https://www.helpndoc.com/es/guias-paso-a-paso/c%C3%B3mo-convertir-un-archivo-docx-de-word-en-un-ebook-epub-o-kindle/>)_
