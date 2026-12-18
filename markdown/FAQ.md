@@ -2,11 +2,11 @@
 
 ## ¿Por qué no se guarda el socio? 
 
-Falta algún dato obligatorio o hay alguno incorrecto. Lee el recuadro rojo de encima del formulario: dice exactamente qué corregir. Tienes la lista completa en Mensajes de error y avisos. 
+Falta algún dato obligatorio o hay alguno incorrecto. Lee el recuadro rojo de encima del formulario: dice exactamente qué corregir. Tienes la lista completa en [Mensajes de error y avisos](<MensajesError.md>). 
 
 ## No me deja elegir la cuota Joven 
 
-La cuota Joven es solo para socios de hasta 25 años y la Senior para los de 65 o más. La aplicación calcula la edad con la fecha de nacimiento. Revisa la fecha o elige otra cuota (ver Dar de alta un socio). 
+La cuota Joven es solo para socios de hasta 25 años y la Senior para los de 65 o más. La aplicación calcula la edad con la fecha de nacimiento. Revisa la fecha o elige otra cuota (ver [Dar de alta un socio](<AltaSocio.md>)). 
 
 ## ¿Puedo escribir la fecha en lugar de usar el calendario? 
 
@@ -22,7 +22,7 @@ Antes de vaciar el formulario la aplicación siempre pide confirmación, y el bo
 
 ## ¿Cómo encuentro a un socio? 
 
-Pulsa Ctrl+F y escribe parte de su nombre. Más detalles en Consultar y gestionar socios. 
+Pulsa Ctrl+F y escribe parte de su nombre. Más detalles en [Consultar y gestionar socios](<TablaSocios.md>). 
 
 ## Imprimir y Exportar no hacen nada 
 
@@ -30,7 +30,7 @@ En la versión 3.0 de GymFit Manager estas opciones todavía no están dispo
 
 ## La aplicación no se abre 
 
-Comprueba que tienes Java 21 o superior con java -version y vuelve a seguir los pasos de Requisitos e instalación.
+Comprueba que tienes Java 21 o superior con java -version y vuelve a seguir los pasos de [Requisitos e instalación](<Instalacion.md>).
 
 ***
-_Creado con el Personal Edition de HelpNDoc: [Escribir folletos de EPub para iPad](<https://www.helpndoc.com/es/crear-ebooks-epub/>)_
+_Creado con el Personal Edition de HelpNDoc: [Moderniza tus archivos de ayuda con la herramienta de conversión WinHelp HLP a CHM de HelpNDoc](<https://www.helpndoc.com/es/guias-paso-a-paso/c%C3%B3mo-convertir-un-archivo-de-ayuda-hlp-winhelp-en-un-archivo-de-ayuda-chm-html-help/>)_

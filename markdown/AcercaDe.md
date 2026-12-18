@@ -13,4 +13,4 @@
 Este manual describe la versión 3.0. Si algo no coincide con lo que ves en pantalla, comprueba la versión en **Ayuda › Acerca de GymFit Manager**.
 
 ***
-_Creado con el Personal Edition de HelpNDoc: [Mantenga sus archivos PDF confidenciales seguros con estas sencillas medidas de seguridad](<https://www.helpndoc.com/es/guias-paso-a-paso/c%C3%B3mo-generar-un-documento-pdf-encriptado-protegido-con-contrase%C3%B1a/>)_
+_Creado con el Personal Edition de HelpNDoc: [Diga adiós a los dolores de cabeza de la documentación con una herramienta de creación de ayuda](<https://www.helpndoc.com/es/noticias-y-articulos/2022-09-27-por-qu%C3%A9-utilizar-una-herramienta-de-creaci%C3%B3n-de-documentaci%C3%B3n-de-ayuda-en-vvezz-de-microsoft-word-para-producir-documentaci%C3%B3n-de-alta-calidad/>)_

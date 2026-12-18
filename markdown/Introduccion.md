@@ -4,6 +4,10 @@ GymFit Manager es la aplicación de escritorio que usa la recepción de los gim
 
 Así es su ventana principal: 
 
+![Image](<lib/CapturaPrincipal.png>) 
+
+*Figura 1. Ventana principal: formulario de alta a la izquierda y tabla de socios a la derecha.* 
+
 ## Qué puedes hacer
 
 * Dar de alta a un socio con sus datos personales, su cuota, sus clases y su IBAN.
@@ -13,11 +17,11 @@ Así es su ventana principal: 
 
 ## Cómo está organizado este manual 
 
-Si es la primera vez que usas la aplicación, empieza por Requisitos e instalación y sigue con Primeros pasos. Cada tarea concreta se explica en Uso de la aplicación, y las dudas habituales están en Preguntas frecuentes. 
+Si es la primera vez que usas la aplicación, empieza por [Requisitos e instalación](<Instalacion.md>) y sigue con [Primeros pasos](<PrimerosPasos.md>). Cada tarea concreta se explica en [Uso de la aplicación](<Uso.md>), y las dudas habituales están en [Preguntas frecuentes](<FAQ.md>). 
 
 ## A quién va dirigido 
 
 A los recepcionistas de GymFit. No hace falta saber de informática: basta con saber usar el ratón y el teclado.
 
 ***
-_Creado con el Personal Edition de HelpNDoc: [Generador de documentación Qt Help de ayuda gratuito](<https://www.helpndoc.com/es/>)_
+_Creado con el Personal Edition de HelpNDoc: [Crear archivos de ayuda para Qt Help Framework](<https://www.helpndoc.com/es/descubrir-funciones/crear-archivos-de-ayuda-para-qt-help-framework/>)_

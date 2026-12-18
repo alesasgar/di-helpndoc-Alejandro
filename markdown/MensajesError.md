@@ -2,6 +2,10 @@
 
 Cuando no se puede guardar un socio, aparece un recuadro rojo encima del formulario. El mensaje dice qué ha pasado y cómo arreglarlo, los campos con problemas se marcan en rojo y el cursor se coloca en el primero. 
 
+![Image](<lib/CapturaError.png>) 
+
+*Figura 6. Formulario vacío al pulsar Guardar socio: se listan los cinco datos que faltan.* 
+
 ## Mensajes y soluciones 
 
 | **Mensaje** | **Solución** |
@@ -36,4 +40,4 @@ En los tres casos, el botón seleccionado por defecto es **No, volver**, que no 
 La línea inferior de la ventana confirma cada acción («Guardado: Laura Gómez Ruiz») o te avisa si algo no se ha hecho («Selecciona primero un socio en la tabla»).
 
 ***
-_Creado con el Personal Edition de HelpNDoc: [Revolucione la salida de su archivo de ayuda CHM con HelpNDoc](<https://www.helpndoc.com/es/descubrir-funciones/crear-archivos-chm-de-ayuda/>)_
+_Creado con el Personal Edition de HelpNDoc: [Maximiza tus capacidades de documentación con Project Analyzer de HelpNDoc](<https://www.helpndoc.com/es/descubrir-funciones/analizador-avanzado-proyectos/>)_

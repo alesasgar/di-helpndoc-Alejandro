@@ -32,4 +32,4 @@
 También puedes abrir cualquier menú con la tecla Alt y la letra subrayada: Alt+A abre Archivo, Alt+S abre Socios.
 
 ***
-_Creado con el Personal Edition de HelpNDoc: [Transforme su proceso de documentación de ayuda con una herramienta de creación de ayuda](<https://www.helpndoc.com/es/>)_
+_Creado con el Personal Edition de HelpNDoc: [Optimice su proceso de documentación con una herramienta de creación de ayuda](<https://www.helpndoc.com/es/noticias-y-articulos/2022-09-27-por-qu%C3%A9-utilizar-una-herramienta-de-creaci%C3%B3n-de-documentaci%C3%B3n-de-ayuda-en-vvezz-de-microsoft-word-para-producir-documentaci%C3%B3n-de-alta-calidad/>)_

@@ -15,7 +15,15 @@ El formulario «Nuevo socio» está a la izquierda de la ventana. Los campos con
 1. En **IBAN**, escribe la cuenta para domiciliar la cuota, o déjalo vacío si paga en recepción.
 1. Pulsa **Guardar socio** o Ctrl+S. 
 
-Si todo es correcto, aparece el aviso verde **Socio guardado**, el socio se añade a la tabla seleccionado y el formulario queda vacío para la siguiente alta. Si falta algún dato, la aplicación te dice cuál; consulta Mensajes de error y avisos. 
+![Image](<lib/CapturaFormulario.png>) 
+
+*Figura 3. Formulario relleno con los datos de Laura Gómez Ruiz, cuota Joven y clase de Spinning.* 
+
+Si todo es correcto, aparece el aviso verde **Socio guardado**, el socio se añade a la tabla seleccionado y el formulario queda vacío para la siguiente alta. Si falta algún dato, la aplicación te dice cuál; consulta [Mensajes de error y avisos](<MensajesError.md>). 
+
+![Image](<lib/CapturaGuardado.png>) 
+
+*Figura 4. Socio guardado: aviso verde, nueva fila en la tabla y contador «Altas hoy» actualizado.* 
 
 ## Tarifas 
 
@@ -38,7 +46,7 @@ La aplicación calcula la edad con la fecha de nacimiento y no deja guardar una 
 * **Cancelar**: descarta el alta. Si has escrito algo, pide confirmación. También se activa con Esc.
 * **Vaciar formulario…** (rojo, a la izquierda): borra lo escrito, siempre con confirmación previa. 
 
-Una vez guardado, puedes ver y modificar el socio en Consultar y gestionar socios.
+Una vez guardado, puedes ver y modificar el socio en [Consultar y gestionar socios](<TablaSocios.md>).
 
 ***
-_Creado con el Personal Edition de HelpNDoc: [Elimine las dificultades de la documentación con una herramienta de creación de ayuda](<https://www.helpndoc.com/es/noticias-y-articulos/2022-09-27-por-qu%C3%A9-utilizar-una-herramienta-de-creaci%C3%B3n-de-documentaci%C3%B3n-de-ayuda-en-vvezz-de-microsoft-word-para-producir-documentaci%C3%B3n-de-alta-calidad/>)_
+_Creado con el Personal Edition de HelpNDoc: [Actualiza tus archivos de ayuda y tu flujo de trabajo con la conversión WinHelp HLP a CHM de HelpNDoc](<https://www.helpndoc.com/es/guias-paso-a-paso/c%C3%B3mo-convertir-un-archivo-de-ayuda-hlp-winhelp-en-un-archivo-de-ayuda-chm-html-help/>)_
