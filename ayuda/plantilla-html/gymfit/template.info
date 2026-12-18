@@ -1,0 +1,15 @@
+[config]
+name=GymFit HTML Template
+category=HTML Documentation
+extension=html
+topicextension=html
+inherits=Default HTML Template
+
+[var_Theme]
+name=Theme
+name.es=Tema
+description=Specify the theme to use.
+Description.es=Especificar el tema a utilizar.
+kind=enum
+values=GymFit|Dark-Blue|Dark-Green|Dark-Orange|Dark-Purple|Light-Blue|Light-Green|Light-Orange|Light-Purple
+default=GymFit

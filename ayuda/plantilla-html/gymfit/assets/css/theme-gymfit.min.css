@@ -1,0 +1,76 @@
+/*
+ * Tema «GymFit» para la plantilla HTML por defecto de HelpNDoc.
+ * Misma paleta que la aplicación GymFit Manager:
+ *   grafito #16211D · gris #EDEFEE · verde #1D6B57 · rojo #A8322D
+ * Esquinas de 2 px como mucho y sin sombras.
+ */
+
+body, h1, h2, h3, h4, h5, h6, .btn, .form-control, .nav-link {
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+a { color: #1D6B57; }
+a:focus, a:hover { color: #155040; }
+
+.btn, .form-control, .form-select, .dropdown-menu, .modal-content { border-radius: 2px !important; }
+.btn-primary { background-color: #1D6B57; border-color: #1D6B57; }
+.btn-primary:hover, .btn-primary:focus, .btn-primary:active, .btn-primary.active, .btn-primary:first-child:active {
+    background-color: #155040; border-color: #155040;
+}
+.btn-primary:focus, .btn-primary:active:focus, .btn-primary.active:focus { box-shadow: none; }
+.form-control:focus, .form-select:focus { border-color: #1D6B57; box-shadow: 0 0 0 1px #1D6B57; }
+
+/* Cabecera: la misma franja oscura que la barra de herramientas de la aplicación */
+header { background-color: #16211D; border-bottom-color: #16211D; color: #fff; }
+header h1 { color: #fff; font-weight: 600; letter-spacing: 0; }
+header .hnd-toggle { border-radius: 2px; border-color: #3A4A43; background-color: transparent; }
+header .hnd-toggle .icon-bar { background-color: #E4EAE7; }
+header .hnd-toggle.active, header .hnd-toggle:active, header .hnd-toggle.focus, header .hnd-toggle:focus,
+header .hnd-toggle:active:focus, header .hnd-toggle:hover { background-color: #22302A; border-color: #3A4A43; }
+header .hnd-toggle.active .icon-bar, header .hnd-toggle:active .icon-bar, header .hnd-toggle.focus .icon-bar,
+header .hnd-toggle:focus .icon-bar, header .hnd-toggle:active:focus .icon-bar, header .hnd-toggle:hover .icon-bar { background-color: #fff; }
+
+/* Panel izquierdo: contenido, índice y búsqueda */
+nav { background-color: #EDEFEE; }
+nav .tab-tabs { border-bottom-color: #C3C9C6; }
+nav .tab-tabs .hnd-toggle { background-color: #E1E5E3; border-color: #C3C9C6; color: #5B6662; border-radius: 2px; }
+nav .tab-tabs .hnd-toggle.active, nav .tab-tabs .hnd-toggle:active, nav .tab-tabs .hnd-toggle.focus,
+nav .tab-tabs .hnd-toggle:focus, nav .tab-tabs .hnd-toggle:active:focus, nav .tab-tabs .hnd-toggle:hover { background-color: #D5DAD7; }
+nav .tab-tabs > li > a, nav .tab-tabs > li > a.active:focus, nav .tab-tabs > li > a.active:hover { color: #5B6662 !important; border-radius: 0 !important; }
+nav .tab-tabs > li > a.active { background-color: #fff !important; color: #1D6B57 !important; }
+nav .tab-tabs > li > a:focus, nav .tab-tabs > li > a:hover,
+nav .tab-tabs > li > a.active:focus, nav .tab-tabs > li > a.active:hover { background-color: #E1E5E3 !important; color: #1D6B57 !important; }
+nav .tab-tabs > li.tab > a::after { background: #1D6B57; }
+nav #search-info { border-left-color: #1D6B57; color: #5B6662; }
+
+#inline-toc { --bs-dropdown-link-hover-color: #1D6B57; }
+#inline-toc .dropdown-item { color: var(--bs-dropdown-link-color) !important; }
+.modal-content .modal-body .relative-list a:focus, .modal-content .modal-body .relative-list a:hover,
+#inline-toc .dropdown-item:focus, #inline-toc .dropdown-item:hover { background-color: #E6F1EC !important; color: #155040 !important; }
+.modal-content .modal-body .relative-list a { color: var(--bs-body-color); }
+
+/* Árbol de temas */
+.jstree .jstree-anchor { color: #16211D; }
+.jstree .jstree-node .jstree-clicked { background-color: #E6F1EC; border-color: transparent; border-left: 3px solid #1D6B57; border-radius: 0; color: #155040; font-weight: 600; }
+.jstree .jstree-node .jstree-hovered { background-color: #E1E5E3; border-color: transparent; border-radius: 0; }
+.jstree .jstree-node.jstree-closed > .jstree-icon.jstree-ocl:before,
+.jstree .jstree-node.jstree-open > .jstree-icon.jstree-ocl:before { color: #5B6662; }
+.jstree .jstree-node.jstree-closed > .jstree-icon.jstree-ocl:hover:before,
+.jstree .jstree-node.jstree-open > .jstree-icon.jstree-ocl:hover:before { color: #1D6B57; }
+
+/* Barra de navegación del tema (ruta y flechas) */
+div#main > article .navigation { border-bottom-color: #DDE1DF; }
+div#main > article .navigation .breadcrumb > li::after { color: #C3C9C6; }
+div#main > article .navigation .nav-arrows a, div#main > article .navigation .nav-arrows button { color: #16211D; }
+div#main > article .navigation .nav-arrows a:hover, div#main > article .navigation .nav-arrows a:focus:hover,
+div#main > article .navigation .nav-arrows button:hover, div#main > article .navigation .nav-arrows button:focus:hover { color: #1D6B57; }
+
+/* Contenido de los temas */
+div#main > article h1, div#main > article h2, div#main > article h3 { color: #16211D; }
+div#topic-content h2, div#topic-content h3 { font-style: normal !important; font-weight: 600 !important; }
+div#topic-content h2 { border-bottom: 1px solid #DDE1DF; padding-bottom: 4px; }
+div#topic-content img { border: 1px solid #C3C9C6; max-width: 100%; height: auto; }
+div#topic-content table { border-collapse: collapse; }
+div#topic-content th, div#topic-content table tr:first-child td { background-color: #EDEFEE; }
+div#topic-content blockquote { border-left: 4px solid #1D6B57; background: #F6F7F7; padding: 8px 14px; margin-left: 0; }
+div#topic-content code { color: #155040; background: #EDEFEE; padding: 1px 4px; border-radius: 2px; }
