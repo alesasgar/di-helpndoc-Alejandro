@@ -24,4 +24,4 @@ Si es la primera vez que usas la aplicación, empieza por [Requisitos e instala
 A los recepcionistas de GymFit. No hace falta saber de informática: basta con saber usar el ratón y el teclado.
 
 ***
-_Creado con el Personal Edition de HelpNDoc: [Crear archivos de ayuda para Qt Help Framework](<https://www.helpndoc.com/es/descubrir-funciones/crear-archivos-de-ayuda-para-qt-help-framework/>)_
+_Creado con el Personal Edition de HelpNDoc: [Transforme su proceso de documentación con Project Analyzer de HelpNDoc](<https://www.helpndoc.com/es/descubrir-funciones/analizador-avanzado-proyectos/>)_

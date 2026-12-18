@@ -46,4 +46,4 @@ Haz clic derecho sobre un socio para ver sus acciones: 
 Si no has seleccionado ningún socio, la barra de estado te pedirá que elijas uno. Más información sobre los avisos en [Mensajes de error y avisos](<MensajesError.md>).
 
 ***
-_Creado con el Personal Edition de HelpNDoc: [Convierta sin esfuerzo su documento de Word en un libro electrónico: una guía paso a paso](<https://www.helpndoc.com/es/guias-paso-a-paso/c%C3%B3mo-convertir-un-archivo-docx-de-word-en-un-ebook-epub-o-kindle/>)_
+_Creado con el Personal Edition de HelpNDoc: [Optimice la creación de archivos de ayuda de su CHM con HelpNDoc](<https://www.helpndoc.com/es/descubrir-funciones/crear-archivos-chm-de-ayuda/>)_

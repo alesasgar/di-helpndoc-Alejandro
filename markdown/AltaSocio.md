@@ -49,4 +49,4 @@ La aplicación calcula la edad con la fecha de nacimiento y no deja guardar una 
 Una vez guardado, puedes ver y modificar el socio en [Consultar y gestionar socios](<TablaSocios.md>).
 
 ***
-_Creado con el Personal Edition de HelpNDoc: [Actualiza tus archivos de ayuda y tu flujo de trabajo con la conversión WinHelp HLP a CHM de HelpNDoc](<https://www.helpndoc.com/es/guias-paso-a-paso/c%C3%B3mo-convertir-un-archivo-de-ayuda-hlp-winhelp-en-un-archivo-de-ayuda-chm-html-help/>)_
+_Creado con el Personal Edition de HelpNDoc: [Logre resultados de documentación profesional con una herramienta de creación de ayuda](<https://www.helpndoc.com/es/noticias-y-articulos/2022-09-27-por-qu%C3%A9-utilizar-una-herramienta-de-creaci%C3%B3n-de-documentaci%C3%B3n-de-ayuda-en-vvezz-de-microsoft-word-para-producir-documentaci%C3%B3n-de-alta-calidad/>)_

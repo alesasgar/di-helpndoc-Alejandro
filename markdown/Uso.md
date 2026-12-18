@@ -11,4 +11,4 @@ Esta sección explica cada tarea que puedes hacer con la aplicación: 
 - [Menús y atajos de teclado](<AtajosTeclado.md>): todas las opciones de menú y sus atajos.
 
 ***
-_Creado con el Personal Edition de HelpNDoc: [Generar eBooks Kindle con facilidad](<https://www.helpndoc.com/es/descubrir-funciones/crear-ebooks-para-amazon-kindle/>)_
+_Creado con el Personal Edition de HelpNDoc: [Edite y exporte sin esfuerzo documentos Markdown](<https://www.helpndoc.com/es/descubrir-funciones/importar-exportar-markdown-usando-herramienta-creacion-documentacion-ayuda-helpndoc/>)_

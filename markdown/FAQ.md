@@ -33,4 +33,4 @@ En la versión 3.0 de GymFit Manager estas opciones todavía no están dispo
 Comprueba que tienes Java 21 o superior con java -version y vuelve a seguir los pasos de [Requisitos e instalación](<Instalacion.md>).
 
 ***
-_Creado con el Personal Edition de HelpNDoc: [Moderniza tus archivos de ayuda con la herramienta de conversión WinHelp HLP a CHM de HelpNDoc](<https://www.helpndoc.com/es/guias-paso-a-paso/c%C3%B3mo-convertir-un-archivo-de-ayuda-hlp-winhelp-en-un-archivo-de-ayuda-chm-html-help/>)_
+_Creado con el Personal Edition de HelpNDoc: [Productor gratuito de EPub](<https://www.helpndoc.com/es/crear-ebooks-epub/>)_

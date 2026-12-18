@@ -40,4 +40,4 @@ En los tres casos, el botón seleccionado por defecto es **No, volver**, que no 
 La línea inferior de la ventana confirma cada acción («Guardado: Laura Gómez Ruiz») o te avisa si algo no se ha hecho («Selecciona primero un socio en la tabla»).
 
 ***
-_Creado con el Personal Edition de HelpNDoc: [Maximiza tus capacidades de documentación con Project Analyzer de HelpNDoc](<https://www.helpndoc.com/es/descubrir-funciones/analizador-avanzado-proyectos/>)_
+_Creado con el Personal Edition de HelpNDoc: [Crear fácilmente EBooks](<https://www.helpndoc.com/es/descubrir-funciones/>)_

@@ -26,4 +26,4 @@ El socio aparecerá al final de la tabla. Tienes la explicación completa de cad
 > Esta versión es la 3.0 de GymFit Manager. Algunas opciones de menú (Imprimir, Exportar, Informes) todavía no están disponibles: al pulsarlas, la barra de estado lo indica.
 
 ***
-_Creado con el Personal Edition de HelpNDoc: [Transforme su proceso de creación de archivos de ayuda CHM con HelpNDoc](<https://www.helpndoc.com/es/descubrir-funciones/crear-archivos-chm-de-ayuda/>)_
+_Creado con el Personal Edition de HelpNDoc: [Editor de EBooks con todas las funciones](<https://www.helpndoc.com/es/crear-ebooks-epub/>)_
