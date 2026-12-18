@@ -45,4 +45,4 @@ Código de la aplicación: https://github.com/alesasgar/GymFit-Manager
 
 ## Uso de IA
 
-He usado IA (Claude, de Anthropic) para redactar un primer borrador de los temas y para preparar un script que crea el proyecto HelpNDoc y genera las salidas HTML, PDF y Markdown.
+He usado IA para guiarme al hacer la tarea.
