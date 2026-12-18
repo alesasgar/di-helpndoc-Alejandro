@@ -8,7 +8,7 @@
 
 | Entregable | Enlace |
 |---|---|
-| Ayuda web (GitHub Pages) | https://alesasgar.github.io/HelpNDoc-gymfit/ |
+| Ayuda web (GitHub Pages) | https://alesasgar.github.io/di-helpndoc-Alejandro/ |
 | Manual en PDF | [entrega/manual.pdf](entrega/manual.pdf) |
 | Manual en Markdown | [markdown/](markdown/) |
 | Proyecto HelpNDoc | [ayuda/Ayuda_alesasgar.hnd](ayuda/Ayuda_alesasgar.hnd) |
